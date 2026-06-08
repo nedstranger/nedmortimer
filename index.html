@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ned Mortimer — Fractional Ops for Small Consumer Brands</title>
+<meta name="description" content="Fractional operations for emerging US food and beverage brands. Forecasting, inventory, and supplier systems — installed in five weeks and run on retainer. Previously ran ops at Proper Snacks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #6b6b6b;
+    --rule: #e5e1d8;
+    --paper: #faf8f4;
+    --accent: #1a1a1a;
+    --serif: "EB Garamond", Georgia, "Times New Roman", serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 21px;
+    line-height: 1.55;
+    font-feature-settings: "kern", "liga", "onum";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 96px 32px 128px;
+  }
+
+  header.masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 120px;
+    font-family: var(--sans);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  header.masthead .name { color: var(--ink); }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 52px;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    margin: 0 0 32px;
+  }
+  h1 em { font-style: italic; color: var(--muted); font-weight: 400; }
+
+  .lede {
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--ink);
+    margin: 0 0 16px;
+  }
+
+  section { margin-top: 96px; }
+
+  h2 {
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 28px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  h3 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 1.25;
+    margin: 0 0 8px;
+  }
+
+  p { margin: 0 0 18px; }
+  p:last-child { margin-bottom: 0; }
+
+  a.inline {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 1px;
+  }
+  a.inline:hover { border-color: var(--ink); }
+
+  ul.offer {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  ul.offer li {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--rule);
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 24px;
+    align-items: baseline;
+  }
+  ul.offer li:last-child { border-bottom: none; }
+  ul.offer .label {
+    font-family: var(--sans);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  ul.offer .body { font-size: 19px; line-height: 1.5; }
+
+  .case {
+    padding: 32px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .case:last-child { border-bottom: none; }
+  .case .meta {
+    font-family: var(--sans);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  .case .result {
+    font-style: italic;
+    color: var(--muted);
+    border-left: 2px solid var(--rule);
+    padding-left: 18px;
+    margin-top: 18px;
+  }
+  .placeholder {
+    background: rgba(0,0,0,0.04);
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-family: var(--sans);
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .contact a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 1px;
+  }
+  .contact a:hover { color: var(--muted); border-color: var(--muted); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 16px 24px;
+    font-size: 19px;
+  }
+  .contact-grid dt {
+    font-family: var(--sans);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    align-self: baseline;
+    padding-top: 4px;
+  }
+  .contact-grid dd { margin: 0; }
+
+  footer {
+    margin-top: 128px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-family: var(--sans);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+  }
+
+  @media (max-width: 600px) {
+    .wrap { padding: 56px 22px 80px; }
+    header.masthead { margin-bottom: 72px; flex-direction: column; gap: 6px; }
+    h1 { font-size: 38px; }
+    .lede { font-size: 20px; }
+    section { margin-top: 72px; }
+    ul.offer li { grid-template-columns: 1fr; gap: 6px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 4px 0; }
+    .contact-grid dt { padding-top: 14px; }
+    .contact-grid dt:first-of-type { padding-top: 0; }
+    footer { flex-direction: column; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <span class="name">Ned Mortimer</span>
+    <span>Fractional Operations</span>
+  </header>
+
+  <h1>Fractional operations for small consumer brands <em>in the United States.</em></h1>
+
+  <p class="lede">I install the forecasting, inventory, and supplier systems that growing food and beverage brands keep meaning to build &mdash; then stay on as the operator who runs them.</p>
+
+  <section>
+    <h2>What I do</h2>
+    <p>Most small consumer brands have a founder, a tight team, and no one whose job is to make the business itself run. Forecasts live in a spreadsheet that one person understands. Wholesale follow-up gets done when there's time. Co-packers chase the brand instead of the other way around. Stockouts happen on the bestsellers; slow-movers pile up in the warehouse.</p>
+    <p>I come in for a defined engagement, build the operating layer the brand should already have, and then run it on a monthly retainer until you're large enough to hire it in-house. Where it earns its keep, I install lightweight AI tooling on top &mdash; demand-forecasting agents, supplier-communication agents, inventory digests &mdash; so the systems stay run even when no one is watching them.</p>
+
+    <ul class="offer">
+      <li>
+        <span class="label">Install</span>
+        <span class="body">A five-week engagement to build the demand-forecasting, inventory, and supplier-management systems your team has been running by hand. Including the AI tooling where it makes the work disappear.</span>
+      </li>
+      <li>
+        <span class="label">Retain</span>
+        <span class="body">A monthly retainer to operate the systems, tune the agents, and absorb the operational work the founders shouldn't be touching anymore.</span>
+      </li>
+      <li>
+        <span class="label">Best fit</span>
+        <span class="body">Founder-led US food and beverage brands doing roughly $1M to $20M in revenue, with ten to fifty SKUs and at least twelve months of trading history.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Background</h2>
+    <p>I grew up in the UK, read law at Cambridge, and spent three years owning operations at Proper Snacks &mdash; at the time one of Europe's fastest-growing snack brands. I left to bootstrap a legal-tech business with another lawyer from the same course; we ran it to £180k in annual revenue on the work of two people. Since 2025 I have been working as a fractional operator for a small number of clients across consumer brands and early-stage software.</p>
+    <p>I live in Vienna. Outside of consulting I write &mdash; a non-fiction book is out in the summer of 2026 &mdash; and play music with my band August and After.</p>
+  </section>
+
+  <section>
+    <h2>Selected work</h2>
+
+    <div class="case">
+      <div class="meta">Case study &middot; Proper Snacks</div>
+      <h3>Building the operating layer at Europe's fastest-growing snack brand</h3>
+      <p>I joined Proper Snacks as the ops team grew the company from a young business into one of Europe's fastest-growing FMCG brands. The demand forecast lived in a single Excel file that one person understood. The US supply chain was being set up from scratch out of Minnesota. International ops, internal legals, and B Corp certification were all open questions.</p>
+      <p>Over three years I rebuilt the forecasting and production-planning model in Excel, set up the Minnesota supply chain, owned international ops and trademarks, and wrote and submitted the environmental, anti-bribery and anti-slavery policies required for B Corp status. I recruited and trained the ops team that took the business through its next stage of growth, and led the migration off Excel onto SAP Business One.</p>
+      <p class="result">Annual operating costs reduced by £200,000 through the rebuilt forecasting model. Successful B Corp certification. A working operations team and ERP in place by handover.</p>
+    </div>
+
+    <div class="case">
+      <div class="meta">Case study &middot; Casehub</div>
+      <h3>Scaling a bootstrapped legal-tech business to £180k in annual revenue</h3>
+      <p>Casehub was a legal lead-generation tool I co-founded with another lawyer from my Cambridge course, targeting UK firms looking for plaintiff-side cases driven by changes in regulation. We had no funding and no team beyond the two of us.</p>
+      <p>I built the email outreach automation, the data-analysis layer that decided which firms to target each quarter, and the operational rhythm that kept a steady pipeline running on two people's time. The work involved processing large bodies of complex regulatory information, turning it into segmented outreach, and tuning the system as response rates shifted.</p>
+      <p class="result">Scaled to £180,000 in annual revenue as a bootstrapped two-person business, with no external capital.</p>
+    </div>
+
+    <div class="case">
+      <div class="meta">Case study &middot; VisionLeads &amp; Ally Chatbot</div>
+      <h3>Earlier work in AI tooling and project management</h3>
+      <p>At VisionLeads, a Vienna-based AI development studio, I am currently building a bespoke internal finance and client-management system. Earlier, I project-managed a series of trials for Ally, an NLP chatbot aimed at alleviating homelessness in the UK &mdash; running the Google Sheets and Chatbase framework that kept the chatbot in working order across three client deployments, all of which I secured through direct pitches.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Get in touch</h2>
+    <p>If you're running a small consumer brand and your operating week is starting to look like the description above, a thirty-minute call is the cheapest way to find out whether a fractional engagement would help.</p>
+    <dl class="contact-grid">
+      <dt>Email</dt>
+      <dd><a href="mailto:hello@nedmortimer.com">hello@nedmortimer.com</a></dd>
+      <dt>Based in</dt>
+      <dd>Vienna &middot; working with US clients</dd>
+      <dt>LinkedIn</dt>
+      <dd><a href="https://www.linkedin.com/in/nedmortimer/">linkedin.com/in/nedmortimer</a></dd>
+      <dt>Book a call</dt>
+      <dd><a href="https://cal.com/ned-mortimer">cal.com/ned-mortimer</a></dd>
+    </dl>
+  </section>
+
+  <footer>
+    <span>Ned Mortimer &middot; Vienna</span>
+    <span>nedmortimer.com</span>
+  </footer>
+
+</div>
+</body>
+</html>
